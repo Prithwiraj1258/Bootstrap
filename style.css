@@ -1,0 +1,11 @@
+.banner-container{
+    height:60vh;
+    background-color: rgb(139, 151, 151);
+}
+.banner-img{
+    width: 200px;
+    height: 400px;
+}
+.form-image{
+    margin-bottom:auto;
+}
